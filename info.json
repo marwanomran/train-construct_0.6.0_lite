@@ -1,0 +1,16 @@
+{
+  "name": "train-construct",
+  "version": "0.6.0",
+  "title": "Construction Train",
+  "author": "kardagan",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.24",
+    "? pycoalprocessing",
+    "? pyindustry",
+    "? pypetroleumhandling",
+    "? pyalienlife",
+    "? pypostprocessing"
+  ],
+  "description": "Build railway blueprints with a dedicated construction train: rails, signals, train stops, track clearing and automatic resupply."
+}
